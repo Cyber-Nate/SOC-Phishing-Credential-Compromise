@@ -1,0 +1,8 @@
+ioc_type,value,description,first_seen_wat
+url,verify-mailboxms365[.]com/login,Credential harvesting page mimicking M365 login,09:17
+ip,185.220.101.47,Eastern Europe - attacker authentication source,09:19
+ip,45.153.160.2,Tor exit node - secondary session,09:22
+email_sender,support@microsoftsupportalert.com,Spoofed sender domain impersonating Microsoft,09:10
+email_subject,"Action Required: Verify Your Mailbox Storage Immediately",Phishing lure with urgency language,09:10
+mailbox_rule,Auto-forward to attacker@protonmail.com,Malicious inbox rule created post-compromise,09:25
+alert,Impossible Travel - Nigeria to Eastern Europe <5min,SIEM-generated geo-velocity correlation alert,09:37
